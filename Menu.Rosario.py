@@ -16,7 +16,7 @@ while portal == "YES":
     print("3. Conditional Statement\n4. Looping Statement")
     print("5. Arrays \n6. Dictionaries \n7. Functions \n8. Exit ") 
     print(" ")
-    Menu = input("Choose topic do you wanted: ")
+    Menu = input("Choose topic do you want: ")
 #----------------------- Printing In Python --------------------
     
   #1
