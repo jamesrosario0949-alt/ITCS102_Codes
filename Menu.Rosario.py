@@ -1,7 +1,7 @@
 #------------------ Menu Program ------------------
 name = input("What is your name?  ")
-section = input("What Section you belong?  ")
-portal = input('Do you want to learn, write "YES" or "NO"?  ').upper()
+section = input("What is your Section?  ")
+portal = input("Do you want to learn? (YES/NO)?").strip().upper()
 cap = name.title()
 sec = section.title()
 print(f"Name: {cap} \nSection: {sec}")
@@ -14,24 +14,24 @@ while portal == "YES":
     print(" --------------------------- Menu----------------------------------")
     print("1. Printing In Python \n2. Variables In Python")
     print("3. Conditional Statement\n4. Looping Statement")
-    print("5. Dictionaries \n6. Functions \n7. Exit ") 
+    print("5. Arrays \n6. Dictionaries \n7. Functions \n8. Exit ") 
     print(" ")
-    choices = input("Choose topic do you wanted: ")
-#--------------- Printing In Python --------------------
+    Menu = input("Choose topic do you wanted: ")
+#----------------------- Printing In Python --------------------
     
-  #Choice 1   
-    if choices == "1":
+  #1
+    if Menu == "1":
       
       while True:
-          print("\t----------– Menu Simple Printing–--------------")
+          print("----------------------- PRINTING IN PYTHON ------------------------")
           print("1. SIMPLE PRINTING \n2. PRINTING WITH STRINGS AND CONCATENATION ")
           print("3. BACK TO MAIN MENU")
           print(" ")
-          printing = input("Choose a number?  ")
+          choices1 = input("Choose a number?  ")
 # choices 1: Simple Printing
-          if printing == "1":
+          if choices1 == "1":
             print(" ")
-            print("--------- Simple Printing --------\n \n")
+            print("-------------------- Simple Printing ----------------------\n \n")
             print("Input:")
             print('print("Apple") \nprint("Orange") \nprint("Anna") ')
             print(" ")
@@ -39,7 +39,7 @@ while portal == "YES":
             print(" ")
             print("-------------------------------------------------------------------")
       #choices 2: Printing with strings
-          elif printing == "2":
+          elif choices1 == "2":
             print("----------- Printing with Strings-----------")
             print(" ")
             print("-------------------------------------------------------------------")
@@ -58,13 +58,13 @@ while portal == "YES":
             print(" ")
             print("World!")
             print("-------------------------------------------------------------------")
-          elif printing == "3":
+          elif choices1 == "3":
             break
           else:
             print("Invalid Choice")
 
-  #2--------------------- VARIABLES IN PYTHON----------------------------------
-    elif choices == "2":
+  #2------------------- VARIABLES IN PYTHON----------------------------------
+    elif Menu == "2":
       
       while True:
           print("-------------VARIABLES IN PYTHON-----------")
@@ -90,12 +90,13 @@ while portal == "YES":
           else:
             print("Invalid")
 
-    #3 --------------------CONDITIONAL STATEMENT----------------------------   
-    elif choices == "3":
+  #3 -----------------CONDITIONAL STATEMENT----------------------------   
+    elif Menu == "3":
       
       while True:
         print("----------CONDITIONAL STATEMENT-----------")
         print("1. CONDITIONAL STATEMENT DEFINITION \n2. CONDITIONAL STATEMENT SAMPLE PROGRAM \n3. BACK TO MAIN MENU")
+        print(" ")
         choices3 = input("Choose a number:   ")
         if choices3 == "1":
           print('A conditional statement (also called an \n implication or if-then statement) is a logical \nstatement that links two propositions \nin the form "If p, then q," where one \noutcome depends on a condition. ')
@@ -124,13 +125,13 @@ while portal == "YES":
         else:
           print("Invalid")
 
-
-   #4 -------------------------- LOOPING STATEMENTS -----------------------------       
-    elif choices == "4":
+   #4 ------------------- LOOPING STATEMENTS ------------------------    
+    elif Menu == "4":
       
       while True:
           print("-----------------LOOPING STATEMENTS-----------------")
-          print("1. LOOPING DEFINITION \n2. FOR LOOP PROGRAM SAMPLE \n3. BACK TO MAIN MENU")
+          print("1. LOOPING DEFINITION \n2. FOR LOOP PROGRAM SAMPLE \n3.WHILE LOOP PROGRAM SAMPLE \n4.BACK TO MAIN MENU")
+          print(" ")
           choices4 = input("Choose a number:  ")
           if choices4 == "1":
             print("Definition:")
@@ -155,25 +156,76 @@ while portal == "YES":
               print()
             print("-------------------------------------------------------------------")
           elif choices4 == "3":
+            print("---------------------- WHILE LOOP ---------------------------------")
+            print(" ")
+            print(" WHILE LOOP SAMPLE PROGRAM: ")
+            print(" ")
+            print("INPUT: ")
+            print(" ")
+            print('islogin = True \nwhile islogin == True: \n\tusername = input("Enter your username:   ") \n\tpassword = ("Enter your password:   ") \n\tif username == "James" and password == "James123": \n\t\tprint("You are logged in") \n\t\tislogin = False \nelse: \n\tprint("Invalid username or password")')
+            print(" ")
+            print("OUTPUT:")
+            print("-------------------------------------------------------------------")
+            print(" ")
+            print("Answer #1: \nusername = James \npassword = James123 \nPrint = You are logged in")
+            print(" ")
+            print("Answer #2: \nusername = Joshua \npassword=James \nPrint = Invalid username or password")
+            print(" ")
+            print("------------------------------------------------------------------")
+          elif choices4 == "4":
             break
           else:
             print("Invalid")
-   #5---------------------- DICTIONARIES ------------------------
-    elif choices == "5":
+   #5---------------------- Arrays ---------------------------------------
+    elif Menu == "5":
+      while True:
+        print("------------------------ARRAYS--------------------------------")
+        print(" ")
+        print("--------------------------------------------------------------")
+        print("1. DEFINITION \n2. ARRAY PROGRAM SAMPLE \n3. BACK TO MAIN MENU")
+        print(" ")
+        choices5 = input("Choose a number: ")
+        print(" ")
+        if choices5 == "1":
+          print("Definition: ")
+          print("array is a data structure that stores \na collection of items of the same data \ntype in contiguous memory, \naccessed by a zero-based index. ")
+        elif choices5 == "2":
+          print("------------------------------------------------------------")
+          print("ARRAYS SAMPLE PROGRAM:")
+          print(" ")                   #0        #1      #2
+          print('INPUT: \nfruits = ["Apple", "Banana", "Orange"] \nfruits.append(Pinapple) \nprint(fruits[0][2] \nprint(fruits)')
+          print(" ")
+          print("OUTPUT:")
+          print(" ")
+          print("['Apple','Orange']\n ['Apple', 'Banana', 'Orange', 'Pineapple']")
+          print(" ")
+          print("-------------------------------------------------------------")
+          print("Functions: ")
+          print(" ")
+          print("append() ---> Adding \ninsert() ---> Adding to Specific Number")
+          print("remove() ---> Remove \npop() ---> Removing Specific Number")
+          print("-------------------------------------------------------------")
+        elif choices5 == "3":
+          break
+        else:
+          print("Invalid")
+          
+   #6---------------------- DICTIONARIES -------------------------------------
+    elif Menu == "6":
       
       while True:
-          print("-----------------DICTIONARIES-------------------")
+          print("-----------------------DICTIONARIES--------------------------")
           print(" ")
           print("1. DICTIONARIES DEFINITION \n2. DICTIONARIES PROGRAM SAMPLE \n3. BACK TO MAIN MENU")
           print(" ")
-          choices7 = input("Choose a number:  ")
-          if choices7 == "1":
-            print("------------------------------------------------")
+          choices6 = input("Choose a number:  ")
+          if choices6 == "1":
+            print("-----------------------------------------------------------")
             print("In Python, a dictionary (dict) is a built-in data \nstructure that stores data in key:value \npairs inside curly braces {}.")
             print(" ")
-            print("------------------------------------------------")
-          elif choices7 == "2":
-            print("-----------------SAMPLE DICTIONARIES------------------------")
+            print("-----------------------------------------------------------")
+          elif choices6 == "2":
+            print("-----------------SAMPLE DICTIONARIES-----------------------")
             print(" ")
             print("Example #1")
             print(" ")
@@ -183,14 +235,14 @@ while portal == "YES":
             print(" ")
             print(" Conceals his presence and \nsignature completely, allowing \nhim to strike without warning.\n=== Stealth")
             print(" ")
-            print("--------------------------------------------------------------")
-          elif choices7 == "3":
+            print("-----------------------------------------------------------")
+          elif choices6 == "3":
             break
           else:
             print("Invalid")
 
-   #6---------------------- FUNCTIONS ------------------------         
-    elif choices == "6":
+   #7---------------------- FUNCTIONS ----------------------------------------         
+    elif Menu == "7":
       
       while True:
           print("------------------FUNCTIONS------------------")
@@ -200,8 +252,8 @@ while portal == "YES":
           print(" ")
           print("1. PRINTING FUNCTIONS \n2. RETURN FUNCTIONS \n3. BACK TO MAIN MENU")
           print(" ")
-          choices5 = input("Choose a number:   ")
-          if choices5 == "1":
+          choices7 = input("Choose a number:   ")
+          if choices7 == "1":
             print("----------------PRINTING FUNCTION---------------")
             print(" ")
             print("-------------------------------------------------------------------")
@@ -210,7 +262,7 @@ while portal == "YES":
             print(" ")
             print('print("My name is", name)')
             print("Output: \nMy name is Joshua")
-          elif choices5 == "2":
+          elif choices7 == "2":
             print("-----------------RETURN FUNCTIONS-----------------")
             print(" ")
             print("Example #1")
@@ -233,17 +285,17 @@ while portal == "YES":
             print("Hello James \nYou are now 18")
             print(" ")
             print("-------------------------------------------------------------------")
-          elif choices5 == "3":
+          elif choices7 == "3":
             break
           else:
             print("Invalid")    
 
-  #8 ------------------------------EXIT----------------------------------   
-    elif choices == "7":  
+  #8 ------------------------EXIT---------------------------------------------   
+    elif Menu == "8":  
       print("Okay, Good Bye!")
       break
 else:
-  print("Invalid")
+  print("Thank You!")
 
 
   
